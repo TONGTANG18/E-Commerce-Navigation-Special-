@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "shopping-app28",
-    "slug": "shopping-app28",
+    "name": "shopping-app",
+    "slug": "shopping-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
